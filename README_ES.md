@@ -5,7 +5,7 @@
 <h1 align="center">Hola 👋, soy Jesús Gándara Martínez</h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Desarrollador+Frontend+%7C+%2B13+a%C3%B1os+de+experiencia;Construyendo+frontends+limpios+y+escalables;Clean+Architecture+%7C+DDD+%7C+React+%7C+TypeScript" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Senior+Software+Developer+%7C+%2B13+a%C3%B1os+de+experiencia;Construyendo+frontends+limpios+y+escalables;Clean+Architecture+%7C+DDD+%7C+React+%7C+TypeScript" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ## 👨‍💻 Sobre mí
 
-- 🔭 Actualmente trabajo en **[Stayforlong](https://www.stayforlong.com/)** como Desarrollador Frontend
+- 🔭 Actualmente trabajo en **[Stayforlong](https://www.stayforlong.com/)** como Senior Software Developer
 - ⏳ **+13 años** de experiencia en el mundo de la programación y el desarrollo web
 - 🏗️ Apasionado de la **Clean Architecture**, **Arquitectura Hexagonal** y **DDD**
 - 🌱 Siempre aprendiendo y mejorando — creo en los pequeños detalles que marcan la diferencia
@@ -46,6 +46,16 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Pi_Harness-5C2D91?style=for-the-badge" alt="Pi Harness" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Clean_Architecture-009688?style=for-the-badge" alt="Clean Architecture" />
   <img src="https://img.shields.io/badge/Arquitectura_Hexagonal-FF6F00?style=for-the-badge" alt="Arquitectura Hexagonal" />
   <img src="https://img.shields.io/badge/DDD-6A1B9A?style=for-the-badge" alt="DDD" />
@@ -57,7 +67,7 @@
 
 | Período           | Empresa                                                               | Rol                      | Destacado                                                                                                                |
 | ----------------- | --------------------------------------------------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| 2022 – Actualidad | **[Stayforlong](https://www.stayforlong.com/)**                       | Desarrollador Frontend   | Design system en React + TS, migración a arquitectura hexagonal, revisión de código, app React Native para Android e iOS |
+| 2022 – Actualidad | **[Stayforlong](https://www.stayforlong.com/)**                       | Senior Software Developer | Design system en React + TS, migración a arquitectura hexagonal, revisión de código, app React Native para Android e iOS |
 | 2017 – 2022       | **[atSistemas (ahora knowmad mood)](https://www.knowmadmood.com/es)** | Desarrollador Frontend   | React + Redux para empresa líder del sector textil                                                                       |
 | 2015 – 2017       | **[Redegal](https://www.redegal.com/es/)**                            | Desarrollador Full-stack | E-commerce con Prestashop, módulos PHP, optimización SEO, caché Akamai                                                   |
 | 2013 – 2015       | **[ZIBLEC Software](http://ziblec.com/)**                             | Desarrollador Web        | HTML5, CSS3, JavaScript, jQuery, PHP, Joomla CMS                                                                         |
@@ -66,9 +76,11 @@
 
 ## 🎓 Educación
 
-- 🎓 **Máster en Ingeniería Informática** — Universidade de Vigo (2013 – 2015)
-- 🎓 **Grado en Ingeniería Informática** — Universidade de Vigo (2009 – 2013)
-- 📜 **Técnico Superior en Administración de Sistemas Informáticos** — IES de Teis / IES A Carballeira (2007 – 2009)
+| Período     | Centro                                                          | Estudios                                                      |
+| ----------- | --------------------------------------------------------------- | ------------------------------------------------------------- |
+| 2013 –      | **[Universidade de Vigo](https://www.uvigo.gal/)**               | Máster en Ingeniería Informática                              |
+| 2009 – 2013 | **[Universidade de Vigo](https://www.uvigo.gal/)**               | Grado en Ingeniería Informática                               |
+| 2007 – 2009 | **IES de Teis / IES A Carballeira**                              | Técnico Superior en Administración de Sistemas Informáticos   |
 
 ---
 
@@ -91,7 +103,7 @@
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=jesusgm&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
+  <img src="https://github-stats-extended.vercel.app/api?username=jesusgm&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
 </p>
 
 <p align="center">
@@ -99,7 +111,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jesusgm&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=jesusgm&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
 </p>
 
 ---
